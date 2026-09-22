@@ -18,13 +18,19 @@ The canonical version of every product fact lives on the website. Where an artic
 
 ## Official API example repositories
 
-Each product has its own repository with an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
+One repository per product, each with an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
 
-| Product | Repository |
-|---|---|
-| [WhatsApp Registration Check](https://github.com/walookup/whatsapp-number-checker-api) | `whatsapp-number-checker-api` |
-| [WhatsApp Avatar Check](https://github.com/walookup/whatsapp-avatar-checker-api) | `whatsapp-avatar-checker-api` |
-| [WhatsApp Business Account Check](https://github.com/walookup/whatsapp-business-checker-api) | `whatsapp-business-checker-api` |
+| Product | Shape | Repository |
+|---|---|---|
+| [WhatsApp Registration Check](https://github.com/walookup/whatsapp-number-checker-api) | Realtime | `whatsapp-number-checker-api` |
+| [WhatsApp Avatar Check](https://github.com/walookup/whatsapp-avatar-checker-api) | Realtime | `whatsapp-avatar-checker-api` |
+| [WhatsApp Business Account Check](https://github.com/walookup/whatsapp-business-checker-api) | Realtime | `whatsapp-business-checker-api` |
+| [WhatsApp Bulk Activity Check](https://github.com/walookup/whatsapp-bulk-activity-api) | Bulk (async) | `whatsapp-bulk-activity-api` |
+| [WhatsApp Bulk Business Check](https://github.com/walookup/whatsapp-bulk-business-api) | Bulk (async) | `whatsapp-bulk-business-api` |
+| [WhatsApp Bulk Profile Check](https://github.com/walookup/whatsapp-bulk-profile-api) | Bulk (async) | `whatsapp-bulk-profile-api` |
+| [WhatsApp Bulk Registration Check](https://github.com/walookup/whatsapp-bulk-registration-api) | Bulk (async) | `whatsapp-bulk-registration-api` |
+
+A **realtime** check answers inside the same HTTP response (`POST /api/v1/check`, or `POST /api/v1/batch-check` for up to 100 identifiers). A **bulk task** takes a file and answers later (`POST /api/v1/bulk-tasks`). They are separate endpoints and are not interchangeable.
 
 ## Responsible use
 
