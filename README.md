@@ -1,6 +1,6 @@
 # WA Lookup resources
 
-Official technical resources, guides and developer articles for **WA Lookup** — WhatsApp registration, avatar and Business-account checks.
+Official technical resources, guides and developer articles for **WA Lookup** — real-time WhatsApp registration, avatar, activity and Business-account checks.
 
 - **Website:** https://walookup.com
 - **Blog:** https://walookup.com/blog
@@ -18,19 +18,19 @@ The canonical version of every product fact lives on the website. Where an artic
 
 ## Official API example repositories
 
-One repository per product, each with an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
+Each repository has an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
 
 | Product | Shape | Repository |
 |---|---|---|
 | [WhatsApp Registration Check](https://github.com/walookup/whatsapp-number-checker-api) | Realtime | `whatsapp-number-checker-api` |
-| [WhatsApp Avatar Check](https://github.com/walookup/whatsapp-avatar-checker-api) | Realtime | `whatsapp-avatar-checker-api` |
+| [WhatsApp Avatar Check](https://github.com/walookup/whatsapp-avatar-checker-api) | Realtime + Bulk (async) | `whatsapp-avatar-checker-api` |
+| [WhatsApp Avatar Analysis](https://github.com/walookup/whatsapp-bulk-profile-api) | Realtime + Bulk (async) | `whatsapp-bulk-profile-api` |
+| [WhatsApp Activity Check](https://github.com/walookup/whatsapp-bulk-activity-api) | Realtime + Bulk (async) | `whatsapp-bulk-activity-api` |
 | [WhatsApp Business Account Check](https://github.com/walookup/whatsapp-business-checker-api) | Realtime | `whatsapp-business-checker-api` |
-| [WhatsApp Bulk Activity Check](https://github.com/walookup/whatsapp-bulk-activity-api) | Bulk (async) | `whatsapp-bulk-activity-api` |
-| [WhatsApp Bulk Business Check](https://github.com/walookup/whatsapp-bulk-business-api) | Bulk (async) | `whatsapp-bulk-business-api` |
-| [WhatsApp Bulk Profile Check](https://github.com/walookup/whatsapp-bulk-profile-api) | Bulk (async) | `whatsapp-bulk-profile-api` |
-| [WhatsApp Bulk Registration Check](https://github.com/walookup/whatsapp-bulk-registration-api) | Bulk (async) | `whatsapp-bulk-registration-api` |
+| [WhatsApp Registration Check](https://github.com/walookup/whatsapp-bulk-registration-api) | Bulk (async) | `whatsapp-bulk-registration-api` |
+| [WhatsApp Business Check](https://github.com/walookup/whatsapp-bulk-business-api) | Bulk (async) | `whatsapp-bulk-business-api` |
 
-A **realtime** check answers inside the same HTTP response (`POST /api/v1/check`, or `POST /api/v1/batch-check` for up to 100 identifiers). A **bulk task** takes a file and answers later (`POST /api/v1/bulk-tasks`). They are separate endpoints and are not interchangeable.
+A **realtime** check answers inside the same HTTP response (`POST /api/v1/check`, or `POST /api/v1/batch-check` for several identifiers). A **bulk task** takes a file and answers later (`POST /api/v1/bulk-tasks`). Base URL `https://api.walookup.com`.
 
 ## Responsible use
 
